@@ -1,82 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title> My First Webpage </title>
-    </head>
-    <body>
-       <section id="home">
-        <h1> Welcome to the second class </h1>
-        <ul>
-    <li>Gbadebo Favour Iretomiwa (26/2239)</li>
-    <li>Henshaw Henry Bassey (26/1138)</li>
-    <li>Hundogan Divine-Favor (26/0859)</li>
-    <li>Ideh Arhorhire Nduka (26/3098)</li>
-    <li>Idowu Morayooluwa David (26/0008)</li>
-    <li>Ifeagwazi Emmanuel Chiagoziem (26/1569)</li>
-    <li>Ifeagwu Ifeacho Jeremy (26/0672)</li>
-    <li>Igbekoyi Modupeoluwa Victor (26/2988)</li>
-    <li>Igho Prince Oghenetejiri (26/2802)</li>
-    <li>Ike Ifechukwu Mario (26/2660)</li>
-  </ul>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My First Webpage</title>
+</head>
+<body>
 
-        <nav>
-         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#registration">Registration</a></li>
-         </ul>
-        </nav>
-       </section>
+  <section id="home">
+    <h1>Welcome to the second class</h1>
+    <ul>
+      <li>Gbadebo Favour Iretomiwa (26/2239)</li>
+      <li>Henshaw Henry Bassey (26/1138)</li>
+      <li>Hundogan Divine-Favor (26/0859)</li>
+      <li>Ideh Arhorhire Nduka (26/3098)</li>
+      <li>Idowu Morayooluwa David (26/0008)</li>
+      <li>Ifeagwazi Emmanuel Chiagoziem (26/1569)</li>
+      <li>Ifeagwu Ifeacho Jeremy (26/0672)</li>
+      <li>Igbekoyi Modupeoluwa Victor (26/2988)</li>
+      <li>Igho Prince Oghenetejiri (26/2802)</li>
+      <li>Ike Ifechukwu Mario (26/2660)</li>
+    </ul>
 
-       <section id="about">
-        <h2> About </h2>
-        <img src="Afroball.png" width="250px" height="250px">
-        <p> My name is Jeremy, and I go to Babcock University. </p>
-
-        <h2> Audio </h2>
-         <audio controls>
-          <source src="TheoryOfEverything.Mp3">
-         </audio>
-
-         <h2> video </h2>
-         <video width="200" controls>
-           <source src="video1.mp4">
-          </video>
-         <p><a href="about.html">More Information</a></p>
-        </section>
-       
-     <section id="services">
-      <h2> Services </h2>
-       <h3> Car </h3>
-      <ol>
-       <li><p> mercedes </p></li>
-       <li><p> bmw </p></li>
-       <li><p> audi </p></li>
-       <li><p> porshe </p></li>
-      <ol/>
-      <h3> Phones </h3>
+    <nav>
       <ul>
-       <li><p> iphone <p></li>
-       <li><p> samsung </p></li>
-       <li><p> tecno </p></li>
-      <ul/>
-     </section>
-  
-    <section id="contact">
-     <h2> Contact Us </h2>
-      <p> Contact us on our Instagram and number, or scan our QR code below </p>
-      <img src="qrcode.png" width="200px" height="200px">
-    </section>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#registration">Registration</a></li>
+      </ul>
+    </nav>
+  </section>
 
-    <section id="registration">
-     <h2> Iphone Event Registration </h2>
-      <p> To sign up for the upcoming event fill the following information below </p>
-     <form action="#event" method="get">
-      <label>Full name <input type="text" name="fullname" minlength="3" required></label>
-      <label>Email <input type="email" name="email" required></label>
-      <label>Password <input type="password" name="password" minlength="6" required></label>
-      <label>Age <input type="number" name="age" min="15" max="60"></label>
+  <section id="about">
+    <h2>About</h2>
+    <!-- File names must match your GitHub files EXACTLY (lowercase recommended) -->
+    <img src="afroball.png" width="250" height="250" alt="Afroball">
+    <p>My name is Jeremy, and I go to Babcock University.</p>
+
+    <h2>Audio</h2>
+    <audio controls>
+      <source src="theoryofeverything.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <h2>Video</h2>
+    <video width="200" controls>
+      <source src="video1.mp4" type="video/mp4">
+      Your browser does not support the video element.
+    </video>
+
+    <p><a href="about.html">More Information</a></p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+
+    <h3>Cars</h3>
+    <ol>
+      <li><p>Mercedes</p></li>
+      <li><p>BMW</p></li>
+      <li><p>Audi</p></li>
+      <li><p>Porsche</p></li>
+    </ol>
+
+    <h3>Phones</h3>
+    <ul>
+      <li><p>iPhone</p></li>
+      <li><p>Samsung</p></li>
+      <li><p>Tecno</p></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Contact us on our Instagram and number, or scan our QR code below</p>
+    <img src="qrcode.png" width="200" height="200" alt="QR code">
+  </section>
+
+  <section id="registration">
+    <h2>iPhone Event Registration</h2>
+    <p>To sign up for the upcoming event, fill in the information below</p>
+
+    <form action="#event" method="get">
+      <label>Full name <input type="text" name="fullname" minlength="3" required></label><br>
+      <label>Email <input type="email" name="email" required></label><br>
+      <label>Password <input type="password" name="password" minlength="6" required></label><br>
+      <label>Age <input type="number" name="age" min="15" max="60"></label><br>
       <label>Date of birth <input type="date" name="dob"></label>
 
       <fieldset>
@@ -88,14 +98,14 @@
       <fieldset>
         <legend>Interests</legend>
         <label><input type="checkbox" name="interest" value="enthusiast"> Enthusiast</label>
-        <label><input type="checkbox" name="interest" value="Normal User"> Normal User</label>
+        <label><input type="checkbox" name="interest" value="normal-user"> Normal User</label>
       </fieldset>
-     <p><a href="#home">Back to top</a></p>
 
-    </section>
-     
+      <button type="submit">Register</button>
+    </form>
 
+    <p><a href="#home">Back to top</a></p>
+  </section>
 
-
-     </body>
-</html>.
+</body>
+</html>
